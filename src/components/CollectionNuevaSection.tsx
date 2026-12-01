@@ -116,7 +116,7 @@ const CollectionNuevaSection = () => {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.8 }}
-                className="group cursor-pointer overflow-hidden shadow-lg md:sticky md:top-28"
+                className="group cursor-pointer relative overflow-hidden shadow-lg md:sticky md:top-28"
                 onClick={() => setSelected(painting)}
               >
                 <img
@@ -125,6 +125,16 @@ const CollectionNuevaSection = () => {
                   loading="lazy"
                   className="w-full h-auto transition-transform duration-700 group-hover:scale-105"
                 />
+                <div className="absolute inset-0 bg-charcoal/0 group-hover:bg-charcoal/40 transition-colors duration-500 flex items-end">
+                  <div className="p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                    <p className="font-display text-xl tracking-wide text-primary-foreground">
+                      {painting.title}
+                    </p>
+                    <p className="font-body text-sm font-light tracking-wider text-primary-foreground/70">
+                      {painting.technique}
+                    </p>
+                  </div>
+                </div>
               </motion.div>
 
               <motion.div
