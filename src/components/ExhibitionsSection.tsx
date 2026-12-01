@@ -15,10 +15,9 @@ const exhibitionsByYear: ExhibitionYear[] = [
   {
     year: "2026",
     exhibitions: [
-      { title: "ArtQro 2026" },
       {
-        title: "Exposición especial «El Arte por la Paz»",
-        note: "Obra presentada: Impermanencia",
+        title: "ArtQro 2026",
+        note: "Exposición «Arte por la Paz», sección «Cuando la paz apenas se sostiene» · Obra presentada: Impermanencia",
       },
       { title: "Arte Libre 2026" },
       { title: "Feria del Arte y el Vino, Tequisquiapan" },

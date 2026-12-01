@@ -28,7 +28,7 @@ const paintings: Painting[] = [
   {
     title: "Impermanencia",
     image: impermanencia,
-    technique: "Mixta sobre cartón corrugado, 76 x 102 cm · 2026 · Exposición Arte por la Paz, ArtQro 2026",
+    technique: "Mixta sobre cartón corrugado, 76 x 102 cm · 2026 · Sección «Cuando la paz apenas se sostiene», exposición «Arte por la Paz», ArtQro 2026",
     description: [
       "La paz suele imaginarse como un estado permanente, pero pocas veces es así. En medio del ruido, las preocupaciones y la oscuridad que todos enfrentamos en distintos momentos de la vida, la paz aparece a menudo como una luz pequeña pero suficiente para guiarnos.",
       "En esta obra, una figura serena contempla una vela cuya luz ilumina la oscuridad que la rodea. La llama simboliza aquello que nos brinda calma y refugio: una persona, un lugar, una actividad o un instante de silencio. Sin embargo, su reflejo nos recuerda que nada permanece igual para siempre. Tanto la paz como la inquietud son estados cambiantes, parte natural de la experiencia humana.",

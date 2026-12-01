@@ -55,7 +55,7 @@ const paintings: Painting[] = [
   {
     title: "Soltar",
     image: soltar.url,
-    technique: "Óleo sobre tela, 40 cm de diámetro",
+    technique: "Óleo sobre tela, 40 cm de diámetro · Febrero 2026",
     description: [
       "El viento mueve el cabello y arrastra algunas hojas que se alejan en el aire. Después de la tormenta, llega el momento de dejar ir aquello que ya pasó. No es un gesto de fuerza, sino de aceptación.",
       "En este cuadro, el movimiento del viento simboliza ese instante en el que se libera lo que pesa. Las hojas que vuelan representan aquello que se suelta para poder seguir adelante. Soltar no significa olvidar, sino permitir que el aire se lleve lo que ya cumplió su tiempo.",
