@@ -11,7 +11,7 @@ interface ExhibitionYear {
 }
 
 // Agrega nuevas exposiciones aquí (más reciente primero).
-const exhibitionsByYear: ExhibitionYear[] = [
+export const exhibitionsByYear: ExhibitionYear[] = [
   {
     year: "2026",
     exhibitions: [
@@ -21,6 +21,16 @@ const exhibitionsByYear: ExhibitionYear[] = [
       },
       { title: "Arte Libre 2026" },
       { title: "Feria del Arte y el Vino, Tequisquiapan" },
+      { title: "Arteza Mictlan" },
+      { title: "Expo Arquitectura CAEQ 2026" },
+      {
+        title: "Happy Soul Project",
+        note: "Guatemala · Obra presentada: Anatomía de la Resiliencia",
+      },
+      {
+        title: "Exposición Colectiva Arte y Arquitectura",
+        note: "Querétaro · Obra presentada: Citta: Arquitectura Interior",
+      },
     ],
   },
   {
@@ -31,7 +41,7 @@ const exhibitionsByYear: ExhibitionYear[] = [
 
 const ExhibitionsSection = () => {
   return (
-    <section id="exhibitions" className="py-20 md:py-32 bg-cream-dark">
+    <section id="exhibitions" className="py-20 md:py-32 bg-muted/20">
       <div className="container max-w-4xl mx-auto px-6">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -64,7 +74,7 @@ const ExhibitionsSection = () => {
               <ul>
                 {group.exhibitions.map((exhibition) => (
                   <li
-                    key={exhibition.title}
+                    key={`${group.year}-${exhibition.title}`}
                     className="border-b border-border py-5 md:py-6 last:border-b-0"
                   >
                     <p className="font-body text-lg md:text-xl text-charcoal font-light tracking-wide">

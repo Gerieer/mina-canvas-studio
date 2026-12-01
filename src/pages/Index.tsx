@@ -17,9 +17,9 @@ const Index = () => {
       <AboutSection />
       <ArtistSection />
       <CollectionNuevaSection />
-      <GallerySection />
       <CollectionDespuesSection />
       <CollectionOjosCerradosSection />
+      <GallerySection />
       <ExhibitionsSection />
       <ContactSection />
     </div>

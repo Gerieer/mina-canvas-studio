@@ -36,7 +36,7 @@ const Navbar = () => {
         <div className="flex items-center justify-center gap-3 md:gap-8">
           {[
             { label: "Sobre", id: "about" },
-            { label: "Galería", id: "gallery" },
+            { label: "Galería", id: "obras" },
             { label: "Exposiciones", id: "exhibitions" },
             { label: "Contacto", id: "contact" },
           ].map((item) => (

@@ -2,13 +2,8 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { X } from "lucide-react";
 
-import comoElSol from "@/assets/como-el-sol.jpg";
-import miMente from "@/assets/mi-mente.jpg";
 import proyectoArte from "@/assets/proyecto-arte.jpg";
 import proyectoMina from "@/assets/proyecto-mina.jpg";
-import anatomia from "@/assets/anatomia-resiliencia.jpg";
-import huesos from "@/assets/huesos-y-flores.jpg";
-import sakura from "@/assets/sakura.jpg";
 import proyectoVerde from "@/assets/proyecto-verde.jpg";
 
 interface Painting {
@@ -18,27 +13,7 @@ interface Painting {
   description: string[];
 }
 
-const paintings: Painting[] = [
-  {
-    title: "Como el Sol",
-    image: comoElSol,
-    technique: "Óleo sobre tela, 50 x 50 cm",
-    description: [
-      "Como el Sol captura un momento lleno de luz y vida, en el que la llegada de la hija transforma todo a su alrededor. La joven, luce una corona de girasoles que simboliza la belleza natural y la energía vital que irradia. Su cabello, movido por el aire, se mezcla con algunos pétalos de los girasoles, dando una sensación de movimiento y frescura.",
-      "Su sonrisa refleja una pureza y una alegría que iluminan la obra, mientras el corazón pintado en su costado izquierdo simboliza el amor y la conexión profunda con su ser interior.",
-      "Como el Sol no solo es una representación de la hija, sino una metáfora de cómo su presencia, como el sol, trae luz, esperanza y claridad a la vida de la artista.",
-    ],
-  },
-  {
-    title: "Mi Mente",
-    image: miMente,
-    technique: "Óleo y hoja de oro sobre tela, 40 x 30 cm",
-    description: [
-      "Mi Mente es una obra profundamente introspectiva que busca dar forma a lo intangible, representando la mente como una entidad presente a menudo difícil de controlar. La artista explora su proceso personal de estar consciente, de no dejarse arrastrar por pensamientos vacíos.",
-      "En esta obra, la mente se muestra como un rostro con los ojos cerrados, una representación simbólica de que no todo lo que nos dice la mente es cierto.",
-      "Mi Mente es un reflejo del viaje hacia la autocomprensión, el control sobre el flujo de pensamientos y la constante búsqueda de la paz interior.",
-    ],
-  },
+export const paintings: Painting[] = [
   {
     title: "Proyecto Arte",
     image: proyectoArte,
@@ -57,36 +32,6 @@ const paintings: Painting[] = [
       "Proyecto Mina es una obra que refleja el poder y el renacer del autoestima, un testimonio visual de la fuerza interna y la autenticidad que la artista ha logrado abrazar. La pintura irradia empoderamiento, proyectando una energía vibrante y luminosa.",
       "A través de una paleta de luces, la artista transmite la idea de que no existe una sola luz que ilumine el camino, sino muchas. Cada destello representa un momento de claridad, una chispa de fuerza que se suma al crecimiento personal y colectivo.",
       "Proyecto Mina invita al espectador a reflexionar sobre cómo, a través de la luz interior, podemos iluminar el camino no solo para nosotros mismos, sino también para quienes nos rodean.",
-    ],
-  },
-  {
-    title: "Anatomía de la Resiliencia",
-    image: anatomia,
-    technique: "Técnica mixta sobre tela, 80 x 60 cm",
-    description: [
-      "Pinté este corazón para mostrar el universo que guardo dentro. En su interior pinté una constelación, símbolo del universo que vive dentro de mí, de la fuerza que me eleva cuando necesito recordar quién soy. El corazón está roto, pero sus grietas están unidas con oro, porque creo en la belleza que nace tras la fractura.",
-      "En el exterior florecen un girasol y una rama de cerezo: dos presencias que sostienen mi mundo, los amores que siempre serán parte de mí. Afuera, una lluvia suave cae y forma charcos donde mi corazón se refleja.",
-      "Anatomía de la resiliencia es mi mapa emocional: mi herida, mi luz, mi amor y mi alma. Es el recordatorio de que incluso con grietas, sigo brillando desde adentro.",
-    ],
-  },
-  {
-    title: "Huesos y Flores",
-    image: huesos,
-    technique: "Técnica mixta sobre tela, 80 x 60 cm",
-    description: [
-      "Pinté Huesos y flores para el Día de Muertos, como un diálogo entre la ausencia y la vida que persiste. En el centro, un esqueleto del que brotan dos flores de cempasúchil desde el costado: son la vida que renace desde lo marchito.",
-      "El fondo dorado envuelve la escena como un espacio fuera del tiempo, un plano donde lo humano se vuelve luz. No es oro terrenal, sino un brillo espiritual, el resplandor de lo que no muere.",
-      "Siete velas acompañan la figura; una de ellas se ha apagado, mientras las otras arden con llamas grandes que dejan un hilo de humo, como si el aire guardara el suspiro de quienes partieron.",
-    ],
-  },
-  {
-    title: "Sakura",
-    image: sakura,
-    technique: "Óleo sobre tela, 50 x 50 cm",
-    description: [
-      "Sakura retrata a un joven sonriendo mientras escucha música, envuelto por la sutil caída de las flores del Sakura.",
-      "La escena refleja un momento de calma y alegría, donde lo cotidiano se funde con la belleza simbólica del sakura, flor que representa la fragilidad, pero también la renovación y la esperanza.",
-      "Él es una persona muy especial en mi vida. Su luz y alegría son tan genuinas como la flor del cerezo: brillan con fuerza incluso después del invierno. Aunque ha enfrentado momentos difíciles, nunca pierde su capacidad de sonreír, de contagiar paz y optimismo.",
     ],
   },
   {
